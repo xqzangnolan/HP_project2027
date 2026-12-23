@@ -8,7 +8,7 @@ OUT=/data/xiaoqi/GCA_NCBI/1.907GCA_from_DOUyi_2026/1.ANNO
 PROKKA=/home/public/PublicSoftware/prokka
 PROTEINS=/home/xiaoqi/tfs_project/3.panaroo/RefDataset_26695_ForAnnotation/HP26695_for_annot_w_phage_T4SS_201015.faa
 BATCH_SIZE=20
-JOBS=4
+JOBS=16
 CPUS=4
 
 export IN OUT PROKKA PROTEINS CPUS
